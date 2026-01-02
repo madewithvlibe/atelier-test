@@ -23,11 +23,11 @@ export default function ProjectCard({ project }: ProjectCardProps) {
 
   useEffect(() => {
     // Generate random geometric lines
-    const generatedLines = [];
+    const generatedLines: Array<{ type: 'h' | 'v'; position: number; length: number }> = [];
     const lineCount = Math.floor(Math.random() * 4) + 3; // 3-6 lines per image
 
     for (let i = 0; i < lineCount; i++) {
-      const type = Math.random() > 0.5 ? 'h' : 'v';
+      const type: 'h' | 'v' = Math.random() > 0.5 ? 'h' : 'v';
       const position = Math.random() * 100;
       const length = Math.random() * 40 + 20; // 20-60% length
 
